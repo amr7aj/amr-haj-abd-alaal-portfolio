@@ -1,0 +1,56 @@
+            body {}
+            
+            header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 20px 40px;
+            }
+            
+            .main {
+                font-family: 'Gill Sans MT', sans-serif;
+                background-image: none;
+                border-radius: 23px;
+            }
+            
+            nav ul {
+                list-style: none;
+                display: flex;
+                gap: 30px;
+                margin: 0px;
+                padding: 0px;
+                text-decoration: none;
+            }
+            
+            nav ul li a:hover {
+                color: #FD3B01;
+                text-decoration: underline;
+            }
+            
+            .hero {
+                justify-self: center;
+                padding: 200px;
+                font-family: 'Gill Sans MT', sans-serif;
+            }
+            
+            .text {
+                h1 {
+                    color: #394346;
+                    font-family: 'Gill Sans MT', sans-serif;
+                }
+                p {
+                    justify-self: center;
+                    color: #394346;
+                }
+            }
+            
+            button {
+                display: flex;
+                justify-self: center;
+                align-self: center;
+                background-color: red;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }

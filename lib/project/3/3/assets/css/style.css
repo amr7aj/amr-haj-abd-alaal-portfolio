@@ -1,0 +1,134 @@
+body{
+    background-image: url('../img/photo_2025-10-14_11-10-17.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.logo{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Poppins',sans-serif;
+    
+}
+.logo h1{
+    color: #007db7;
+}
+.logo p{
+    color: #073545;
+}
+.all{
+display: grid;
+grid-template-columns: 1fr 1fr;
+margin-top: 100px;
+
+}
+
+.left{
+    color: #666;
+    margin-left: 200px;
+    line-height: 50px;
+    
+}
+.left ul b{
+    font-size: 25px;
+    font-weight: bold;
+    color: #007db7;
+}
+.left li{
+    list-style: none;
+    
+}
+.left ul li a {
+border: 15px #8dcce9 solid;
+border-radius: 50%;
+background-color: #8dcce9;
+
+}
+
+
+.right{
+    background-color: white;
+    border-radius:10px ;
+    width: 400px;
+    height: 400px;
+    text-decoration: none;
+    color: #666;
+    border-top: 10px solid #007db7;
+    border-bottom: 10px solid #007db7;
+    padding-left: 25px;
+    
+}
+button{
+    color: white;
+    background-color: #007db7;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-family: 'Source Sans Pro', sans-serif;
+    border: 1px #007db7 solid;
+    font-weight: bold;
+}
+.icon-box-phone,
+.icon-info,
+.icon-box-email{
+    margin-right: 15px;  
+}
+.icon-box-phone i,
+.icon-info i{
+color: #666;
+background-color: #a2d3ea;
+
+}
+.icon-box-email i{
+    color: white;
+background-color:#007db7;
+
+}
+.left ul li {
+    opacity: 0;
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.left ul li:nth-child(1) { animation-delay: 0.2s; }
+.left ul li:nth-child(2) { animation-delay: 0.4s; }
+.left ul li:nth-child(3) { animation-delay: 0.6s; }
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+
+    
+}
+@media (max-width: 768px) {
+    .all {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .left ul li {
+        animation: fadeInLeft 0.6s ease forwards;
+    }
+}
+@keyframes slideInSend {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.right button {
+    animation: slideInSend 0.8s ease-out 1s forwards;
+    opacity: 0;
+}
+ 

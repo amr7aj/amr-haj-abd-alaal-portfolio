@@ -1,0 +1,87 @@
+body{
+    background-color: #dff5e9;
+}
+
+
+h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+    color: #0cac96;
+    font-family: 'Poppins',sans-serif;
+    margin: 30px 0;
+    
+}
+
+
+
+
+.intr{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3,1fr);
+    gap:20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    
+    
+    
+    
+}
+.intr img{
+    
+border-radius: 50%;
+font-family: 'Poppins',sans-serif;
+
+
+
+}
+.intr p{
+font-family: 'Poppins',sans-serif; 
+color: #666; 
+}
+.intr h2{
+     font-family: 'Poppins',sans-serif;
+     color: #0cac96;
+}
+.intr button{
+    background-color: #0cac96;
+    color: white;
+     font-family: 'Poppins',sans-serif;
+     font-weight: bold;
+     font-size: 18px;
+     padding: 10px 20px ;
+     border: 1px solid #0cac96;
+     border-radius: 10px;
+     animation:float 3s ease-in-out infinite;
+}
+
+.intr button:hover{
+background-color: #85d5ca;
+}
+.E img{
+    width: 101px;
+    height: 101px;
+    
+}
+.F img{
+    width: 101px;
+    height: 101px;
+    
+}
+.A, .B, .C, .D, .E, .F {
+    border: 2px solid #0cac96;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    background-color: #fff;
+    }
+    @keyframes float{
+0%, 100% { 
+        transform: translateY(0); 
+    }
+    50% { 
+        transform: translateY(-10px);
+    }}
